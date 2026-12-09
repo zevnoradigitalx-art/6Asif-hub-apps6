@@ -1,0 +1,4 @@
+/api/* /.netlify/functions/api/:splat 200!
+/sitemap.xml /.netlify/functions/api/sitemap.xml 200!
+/apps/* /.netlify/functions/api/apps-page/:splat 200!
+/* /index.html 200
